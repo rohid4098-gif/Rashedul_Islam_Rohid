@@ -1,0 +1,8 @@
+Name: Rashedul Islam Rohid
+ID: 22-48623-3
+
+Course 1 Name: Compiler Design
+Grade: 4.00 
+
+Course 2 Name: Digital Logic And Circuits
+Grade: 3.75 
